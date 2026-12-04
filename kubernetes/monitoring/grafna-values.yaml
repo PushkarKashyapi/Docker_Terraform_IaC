@@ -1,0 +1,50 @@
+# Grafana deployment configuration
+
+replicas: 1
+
+# Resource allocation
+resources:
+  requests:
+    cpu: 50m
+    memory: 128Mi
+  limits:
+    cpu: 250m
+    memory: 256Mi
+
+# Disable persistent storage for learning
+persistence:
+  enabled: false
+
+# Internal Kubernetes service
+service:
+  type: ClusterIP
+  port: 80
+
+# Admin credentials
+admin:
+  existingSecret: grafana-admin-secret
+  userKey: admin-user
+  passwordKey: admin-password
+
+# Configure Prometheus as the default data source
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        type: prometheus
+        access: proxy
+        url: http://prometheus-server.monitoring.svc.cluster.local
+        isDefault: true
+        editable: true
+
+# Disable external access for now
+ingress:
+  enabled: false
+
+# Disable unnecessary sidecars
+sidecar:
+  dashboards:
+    enabled: false
+  datasources:
+    enabled: false

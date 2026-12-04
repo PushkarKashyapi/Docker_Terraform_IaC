@@ -1,0 +1,38 @@
+# Prometheus server configuration
+server:
+  enabled: true
+
+  retention: "3d"
+
+  persistentVolume:
+    enabled: false
+
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: 500m
+      memory: 512Mi
+
+  replicaCount: 1
+
+# Disable components we will configure separately
+alertmanager:
+  enabled: false
+
+pushgateway:
+  enabled: false
+
+# Collect Kubernetes object-state metrics
+kube-state-metrics:
+  enabled: true
+
+# Collect node-level metrics
+prometheus-node-exporter:
+  enabled: true
+
+# Keep Prometheus itself lightweight
+configmapReload:
+  prometheus:
+    enabled: true
