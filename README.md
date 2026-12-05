@@ -794,7 +794,7 @@ below.
 
 #### Terraform infrastructure and Kubernetes workflow
 
-![Terraform workflow](<img width="926" height="866" alt="image" src="https://github.com/user-attachments/assets/d0db644a-fef6-416a-afb8-94801b925536" />)
+![Terraform workflow](https://github.com/user-attachments/assets/d0db644a-fef6-416a-afb8-94801b925536)
 
 ## Security Practices
 
