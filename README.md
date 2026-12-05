@@ -790,7 +790,7 @@ below.
 #### Application CI/CD workflow
 
 
-![Application CI/CD workflow](docs/images/application-cicd-workflow.png)
+![Application CI/CD workflow](https://github.com/user-attachments/assets/92f4392d-235c-4668-8940-1dfc78a23bda)
 
 #### Terraform infrastructure and Kubernetes workflow
 
