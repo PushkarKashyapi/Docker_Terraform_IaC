@@ -1,4 +1,4 @@
-# Vault  Production Style DevOps Project
+# Vault:  Production Style DevOps Project
 
 > A secure text encryption and decryption application deployed on AWS
 > EKS using Docker, Kubernetes, Terraform, and GitHub Actions.
