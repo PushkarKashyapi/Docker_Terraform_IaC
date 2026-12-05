@@ -789,17 +789,12 @@ below.
 
 #### Application CI/CD workflow
 
-```{=html}
-<!-- Replace this placeholder with your first workflow image. -->
-```
+
 ![Application CI/CD workflow](docs/images/application-cicd-workflow.png)
 
 #### Terraform infrastructure and Kubernetes workflow
 
-```{=html}
-<img width="926" height="866" alt="image" src="https://github.com/user-attachments/assets/d0db644a-fef6-416a-afb8-94801b925536" />
-```
-![Terraform workflow](docs/images/terraform-workflow.png)
+![Terraform workflow](<img width="926" height="866" alt="image" src="https://github.com/user-attachments/assets/d0db644a-fef6-416a-afb8-94801b925536" />)
 
 ## Security Practices
 
