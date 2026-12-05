@@ -4,12 +4,7 @@
 > EKS using Docker, Kubernetes, Terraform, and GitHub Actions.
 
 ```{=html}
-<!--
-README tip:
-- Replace the two workflow image placeholders below with your actual screenshots.
-- Example: ![Application CI/CD workflow](docs/images/application-cicd.png)
-- Example: ![Terraform workflow](docs/images/terraform-workflow.png)
--->
+
 ```
 ## Table of Contents
 
