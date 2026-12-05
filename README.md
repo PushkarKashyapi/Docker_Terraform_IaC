@@ -797,7 +797,7 @@ below.
 #### Terraform infrastructure and Kubernetes workflow
 
 ```{=html}
-<!-- Replace this placeholder with your second workflow image. -->
+<img width="926" height="866" alt="image" src="https://github.com/user-attachments/assets/d0db644a-fef6-416a-afb8-94801b925536" />
 ```
 ![Terraform workflow](docs/images/terraform-workflow.png)
 
